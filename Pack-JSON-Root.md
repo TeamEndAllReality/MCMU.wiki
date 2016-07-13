@@ -13,4 +13,4 @@ An example of a bare bones pack file is
 }
 ```
 
-To continue with the pack formatting and to have the program download files [Here](../Pack-JSON-Download-file-format)!
+To continue with the pack formatting and to have the program download files [Here](Pack-JSON-Download-file-format)!
