@@ -3,5 +3,6 @@
 
 [Donwload File Format](Pack-JSON-Download-file-format)
 
+[(ADV Users) Userscript](userscript)
 ### Client JSON format
 [Creating the Client JSON](Client-JSON)
