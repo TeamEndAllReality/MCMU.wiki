@@ -1,12 +1,13 @@
 The root of the pack JSON has a "key" for the Config URL, name ConfURL, an array of files (named files), and optionally a file removal array, named rmfiles.
 
 An example of a bare bones pack file is
-   `{
-   "ConfURL": "\<URL to pack's config zip\>",
+```
+{
+   "ConfURL": "<URL to pack's config zip>",
    "files": [
-   \<Json File Download Objects\>,
+      <Json File Download Objects>,
    ],
    "rmfiles": [
-   \<JSON File Remove Objects\>,
+      <JSON File Remove Objects>,
    ]
-   }`
+}```
