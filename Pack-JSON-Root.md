@@ -1,4 +1,4 @@
-The root of the pack JSON has a "key" for the Config URL, name ConfURL, an array of files (named files), and optionally a file removal array, named rmfiles.
+The root of the pack JSON has a "key" for the Config URL (it should link to a zip file), named ConfURL, an array of files (named files), and optionally a file removal array, named rmfiles.
 
 An example of a bare bones pack file is
 ```
