@@ -1,7 +1,7 @@
 ###Pack - JSON formattings
-[[Pack-JSON-Root]]
+[JSON Root](../Pack-JSON-Root)
 
-[[Pack-JSON-Download-file-format]]
+[Donwload File Format](../Pack-JSON-Download-file-format)
 
-### Client JSON formattings
-[[Client-JSON]]
+### Client JSON format
+[Creating the Client JSON](../Client-JSON)
